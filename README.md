@@ -34,7 +34,7 @@ Requirements: Python 3.11+
 ```bash
 cd backend
 python -m venv .venv
-.venv\Scriptsctivate        # Windows (macOS/Linux: source .venv/bin/activate)
+.venv\Scripts\activate       # Windows (macOS/Linux: source .venv/bin/activate)
 pip install -r requirements.txt
 uvicorn app.main:app --reload
 ```
